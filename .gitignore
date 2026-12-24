@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# private voices and the call database
+recordings/
+data/
+*.db
+*.db-*
+
+# local tools and generated files
+.venv/
+.python/
+.uv-cache/
+out/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+datasets/

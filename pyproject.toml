@@ -1,0 +1,19 @@
+[project]
+name = "neverending-song"
+version = "0.1.0"
+description = "Call an AI bandleader, sing five bad seconds, and hear yourself in the band."
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["numpy>=2", "scipy>=1.14", "soundfile>=0.12", "aiohttp>=3.10", "anthropic>=2", "twilio>=9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=1", "pytest-xdist>=3"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tests"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.setuptools]
+packages = ["song", "server"]

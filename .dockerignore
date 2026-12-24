@@ -1,0 +1,5 @@
+*
+!song/**
+!server/**
+!pyproject.toml
+**/__pycache__
